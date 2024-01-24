@@ -1,0 +1,1 @@
+The board that was designed was tested by motor controlling and connect to software in this step try to connect to x-ray power source .
